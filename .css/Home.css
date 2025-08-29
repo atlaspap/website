@@ -1,0 +1,805 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos gerais */
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f7faff;
+  color: #333;
+  overflow-y: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+/** Menu lateral - Navbar **/
+.navbar {
+  position: fixed;
+  width: 240px;
+  height: 100vh;
+  background-color: white;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-items: space-between;
+  z-index: 100;
+}
+
+.nav-logo {
+  text-align: center;
+  position: relative;
+  top: 80px;
+}
+
+.nav-logo img {
+  width: 130px;
+}
+
+.nav-logo h1 {
+  font-size: 24px;
+  color: #00a2ff;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.nav-items {
+  width: 100%;
+  align-items: center;
+  margin-bottom: auto;
+  margin-top: auto;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  padding: 15px 0px 15px 20%;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.nav-item:hover {
+  background-color: #f0f8ff;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-item img {
+  width: 30px;
+}
+
+.nav-item h2 {
+  font-size: 20px;
+  color: #555;
+  margin: 0;
+}
+
+.nav-login {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+
+  position: relative;
+  bottom: 30px;
+}
+
+.nav-login img {
+  width: 40px;
+}
+
+.nav-login-btn {
+  background-color: #00a2ff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.nav-login-btn:hover {
+  background-color: #007bff;
+}
+
+.nav-login p {
+  font-size: 14px;
+  color: #777;
+  font-weight: 500;
+}
+
+.home {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 240px);
+  height: 100vh;
+  margin-left: 240px;
+}
+
+/** Header - Slider **/
+
+.header-home {
+  background: linear-gradient(45deg, #abddfc 41%, #00a2ff 100%);
+  height: 40vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.sliders-space {
+  display: flex;
+  width: 100%;
+  transition: transform 1s ease-in-out;
+  align-items: center;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.sliders-space > div {
+  flex: 0 0 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  height: 100%;
+  padding: 0 50px;
+}
+
+.content-1 {
+  flex: 1;
+  text-align: center;
+  padding-right: 50px;
+  max-height: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.content-2 {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.img-slider {
+  height: 100%;
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
+  display: block;
+  line-height: 0;
+  font-size: 0;
+}
+
+/* Ajuste específico para cada imagem do slider */
+#c2s1 img,
+#c2s2 img,
+#c2s3 img,
+#c2s4 img {
+  height: 100%;
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
+  display: block;
+  line-height: 0;
+  font-size: 0;
+}
+
+/* Ajuste específico para imagens menores */
+#c2s2 img {
+  max-height: 35vh;
+}
+
+/* Ajuste específico para imagens maiores */
+#c2s1 img,
+#c2s3 img,
+#c2s4 img {
+  max-height: 40vh;
+}
+
+.title-s1c1,
+.title-s2c1,
+.title-s3c1,
+.title-s4c1 {
+  font-size: 3.2vh;
+  margin-bottom: 2vh;
+  text-align: center;
+  width: 100%;
+  color: #326ab2 !important;
+  font-weight: 600;
+  opacity: 0;
+  animation: fadeIn 1s ease-out forwards;
+}
+
+.descricao-s1c1,
+.descricao-s2c1,
+.descricao-s3c1,
+.descricao-s4c1 {
+  font-size: 2vh;
+  line-height: 1.6;
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+  color: #00a2ff !important;
+  font-weight: 500;
+  opacity: 0;
+  animation: fadeIn 1s ease-out forwards;
+  animation-delay: 0.3s;
+}
+
+/* Botões de navegação */
+.slider-btns {
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  background-color: #f0f8ff;
+  padding: 6px 12px;
+  width: 21vh;
+  border-radius: 30px;
+  margin: 0 auto;
+  position: relative;
+  box-shadow: 0 4px 5px rgba(0, 0, 0, 0.3);
+  gap: 10px;
+}
+
+.slider-btn {
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  border: 2px;
+  border-style: solid;
+  border-color: #00a2ff;
+  background-position: center;
+  margin: 5px;
+  align-items: center;
+  cursor: pointer;
+  background-color: white;
+}
+
+.slider-btn.active {
+  background: linear-gradient(45deg, #00a2ff, #c4eaff);
+  background-position: center;
+}
+
+.slider-btn:hover {
+  background: linear-gradient(45deg, #00a2ff, #c4eaff);
+}
+
+/* Garantir visibilidade da imagem e do conteúdo no slider ativo */
+.sliders-space > div.active {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 1s ease-in-out, visibility 1s ease-in-out;
+}
+
+/* Animação para a opacidade */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: fadeIn 1s ease-out forwards;
+  animation-delay: 0.3s;
+  opacity: 0;
+}
+
+.title-s1c1,
+.title-s2c1,
+.title-s3c1,
+.title-s4c1 {
+  opacity: 0;
+}
+
+.descricao-s1c1,
+.descricao-s2c1,
+.descricao-s3c1,
+.descricao-s4c1 {
+  opacity: 0;
+}
+
+/** Body **/
+
+.body-home {
+  height: 60vh;
+  background-color: #fff;
+  background-size: cover;
+  background-image: url(../.resources/atlas-bgtext.png);
+}
+
+.body-content {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+  margin-top: -75px;
+}
+
+.body-text {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+/* BARRA DE PESQUISA VIAGENS */
+.body-seldestinos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f7faff;
+  padding: 20px;
+  border-radius: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.body-seldestinos div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-right: 20px;
+  width: 220px;
+}
+
+.body-seldestinos label {
+  font-size: 14px;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* Estilos para selects e inputs de data */
+.body-seldestinos select,
+.body-seldestinos input[type="date"] {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: 2px solid #ccc;
+  background-color: white;
+  color: #666;
+  font-weight: 500;
+  width: 100%;
+  text-align: center;
+}
+
+/* Estilos para os campos de texto (calendários) */
+.body-seldestinos input[type="text"] {
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: 2px solid #ccc;
+  background-color: white;
+  color: #666;
+  font-weight: 500;
+  width: 100%;
+  text-align: center;
+  position: relative;
+}
+
+/* Remover setas dos selects */
+.body-seldestinos select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: none;
+}
+
+/* Remover seta padrão do Firefox */
+.body-seldestinos select::-ms-expand {
+  display: none;
+}
+
+.body-seldestinos select:focus,
+.body-seldestinos input[type="date"]:focus,
+.body-seldestinos input[type="text"]:focus {
+  border-color: #00a2ff !important;
+  box-shadow: 0 0 5px #00a2ff !important;
+  outline: none !important;
+}
+
+.body-seldestinos select option:hover {
+  background-color: #f0f8ff;
+}
+
+/* Estilo para os inputs do flatpickr */
+.flatpickr-input {
+  background-color: white !important;
+  text-align: center !important; /* Forçar centralização */
+  color: #333 !important; /* Voltar para a cor original */
+  font-weight: 500 !important; /* Voltar para o peso original */
+}
+
+/* Garantir que os inputs alternativos do flatpickr também estejam centralizados */
+.flatpickr-input.flatpickr-input-active,
+.flatpickr-input + .flatpickr-input {
+  text-align: center !important;
+  color: #333 !important; /* Voltar para a cor original */
+  font-weight: 500 !important; /* Voltar para o peso original */
+}
+
+/* Adicionar de volta o ícone de calendário com posicionamento absoluto */
+.calendar-input {
+  cursor: pointer;
+  position: relative;
+}
+
+.calendar-input::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: 15px;
+  transform: translateY(-50%);
+  width: 20px;
+  height: 20px;
+  background-image: url("../.resources/calendar.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  pointer-events: none; /* Para não interferir nos cliques */
+}
+
+/* Remover o background-image original */
+input.calendar-input {
+  background-image: none;
+}
+
+/* Centralizar elementos gerados pelo flatpickr */
+.numInputWrapper input {
+  text-align: center !important;
+}
+
+/* Forçar o ajuste para todos os inputs relacionados ao flatpickr */
+input.flatpickr-input,
+.flatpickr-input.form-control,
+.flatpickr-input.flatpickr-input,
+input.flatpickr-input[readonly] {
+  text-align: center !important;
+  padding-left: 10px !important;
+  padding-right: 10px !important;
+  color: #333 !important; /* Voltar para a cor original */
+  font-weight: 500 !important; /* Voltar para o peso original */
+}
+
+.flatpickr-calendar {
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.flatpickr-day.selected,
+.flatpickr-day.startRange,
+.flatpickr-day.endRange,
+.flatpickr-day.selected.inRange,
+.flatpickr-day.startRange.inRange,
+.flatpickr-day.endRange.inRange,
+.flatpickr-day.selected:focus,
+.flatpickr-day.startRange:focus,
+.flatpickr-day.endRange:focus,
+.flatpickr-day.selected:hover,
+.flatpickr-day.startRange:hover,
+.flatpickr-day.endRange:hover,
+.flatpickr-day.selected.prevMonthDay,
+.flatpickr-day.startRange.prevMonthDay,
+.flatpickr-day.endRange.prevMonthDay,
+.flatpickr-day.selected.nextMonthDay,
+.flatpickr-day.startRange.nextMonthDay,
+.flatpickr-day.endRange.nextMonthDay {
+  background: #00a2ff;
+  border-color: #00a2ff;
+}
+
+.flatpickr-months .flatpickr-month,
+.flatpickr-months .flatpickr-prev-month,
+.flatpickr-months .flatpickr-next-month {
+  color: #00a2ff;
+  fill: #00a2ff;
+}
+
+/* Oculta o ícone de calendário nativo */
+input[type="text"]::-webkit-calendar-picker-indicator {
+  display: none;
+}
+
+/** Ajustes no botão de pesquisa **/
+
+.btn-pesquisar {
+  display: inline-block;
+  background-color: #00a2ff;
+  color: white;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: auto; /* Alinhar à direita */
+}
+
+.btn-pesquisar:hover {
+  background-color: #007bff;
+}
+
+/* Body - Info */
+
+.body-info {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.body-info div {
+  background-color: #f7faff;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: calc(25% - 20px);
+  min-width: 200px;
+  border-bottom: 4px solid transparent;
+}
+
+.body-info div:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  border-bottom: 4px solid #00a2ff;
+}
+
+.body-info img {
+  width: 70px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.body-info h3 {
+  font-size: 20px;
+  color: #00a2ff;
+  margin-bottom: 15px;
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.body-info h3::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(to right, #c4eaff, #00a2ff);
+  border-radius: 2px;
+}
+
+.body-info p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.descricao-s1c1,
+.descricao-s2c1,
+.descricao-s3c1,
+.descricao-s4c1 {
+  color: #00a2ff;
+}
+
+.title-s1c1,
+.title-s2c1,
+.title-s3c1,
+.title-s4c1 {
+  color: #326ab2;
+}
+
+/* Ajustes nos placeholders */
+.body-seldestinos select::placeholder,
+.body-seldestinos input::placeholder {
+  color: #999;
+  opacity: 0.7;
+  font-weight: 500;
+}
+
+/* Remover regra adicional para selects */
+.body-seldestinos select {
+  color: #333;
+  font-weight: 500;
+}
+
+/** Responsividade **/
+@media (max-width: 1200px) {
+  .body-seldestinos {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .body-seldestinos div {
+    width: calc(50% - 20px);
+  }
+
+  .body-info {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .body-info div {
+    width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 992px) {
+  .title {
+    font-size: 92px;
+  }
+
+  .descricao {
+    font-size: 18px;
+  }
+
+  .body-seldestinos div {
+    width: 100%;
+  }
+
+  .body-info div {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+
+  .nav-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-item {
+    padding: 10px;
+  }
+
+  .home {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .title {
+    font-size: 72px;
+  }
+
+  .descricao {
+    font-size: 16px;
+  }
+
+  .sliders-space {
+    flex-direction: column;
+  }
+
+  .content-1,
+  .content-2 {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .img-slider {
+    max-height: 200px;
+  }
+}
+
+@media (max-width: 576px) {
+  .title {
+    font-size: 52px;
+  }
+
+  .descricao {
+    font-size: 14px;
+  }
+
+  .body-seldestinos-text {
+    font-size: 14px;
+  }
+
+  .body-info h3 {
+    font-size: 18px;
+  }
+
+  .body-info p {
+    font-size: 14px;
+  }
+}
+
+.title {
+  font-size: 122px;
+  color: white;
+  font-weight: 800;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  letter-spacing: 2px;
+  opacity: 0;
+}
+
+.descricao {
+  font-size: 22px;
+  color: white;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  margin-top: -25px;
+  opacity: 0;
+}
+
+.services {
+  display: flex;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.service-card {
+  background: #f7faff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: fadeIn 1s ease-out forwards;
+  animation-delay: 0.3s;
+  opacity: 0;
+}
+
+.title-s1c1,
+.title-s2c1,
+.title-s3c1,
+.title-s4c1 {
+  opacity: 0;
+}
+
+.descricao-s1c1,
+.descricao-s2c1,
+.descricao-s3c1,
+.descricao-s4c1 {
+  opacity: 0;
+}

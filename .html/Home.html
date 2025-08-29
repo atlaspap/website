@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATLAS - HOME</title>
+    <link rel="shortcut icon" href="../.resources/logo-white-no.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+    <link rel="stylesheet" href="../.css/Home.css" />
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="../.js/Home.js" type="text/javascript" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-logo">
+        <img src="../.resources/logo-white-no.png" alt="Logo Atlas" />
+        <h1>atlas</h1>
+      </div>
+
+      <div class="nav-items">
+        <a href="Home.html">
+          <div class="nav-item">
+            <img src="../.resources/home.png" alt="Ícone Home" />
+            <h2>Home</h2>
+          </div>
+        </a>
+
+        <a href="Frotas.html">
+          <div class="nav-item">
+            <img src="../.resources/frotas.png" alt="Ícone Frotas" />
+            <h2>Frotas</h2>
+          </div>
+        </a>
+        <a href="Rotas.html">
+          <div class="nav-item">
+            <img src="../.resources/routes.png" alt="Ícone Rotas" />
+            <h2>Rotas</h2>
+          </div>
+        </a>
+        <a href="Contact.html">
+          <div class="nav-item">
+            <img src="../.resources/contacts.png" alt="Ícone Contactos" />
+            <h2>Contactos</h2>
+          </div>
+        </a>
+        <a href="AboutUs.html">
+          <div class="nav-item">
+            <img src="../.resources/about-us.png" alt="Ícone Sobre Nós" />
+            <h2>Sobre Nós</h2>
+          </div>
+        </a>
+      </div>
+
+      <div class="nav-login">
+        <p>&copy; 2025 ATLAS</p>
+      </div>
+    </nav>
+    <container class="home">
+      <container class="header-home">
+        <div class="sliders-space">
+          <div class="slider-1">
+            <div class="content-1" id="c1s1">
+              <h2 class="title-s1c1 animate-fade-in">
+                Conforto e Segurança nas Suas Viagens
+              </h2>
+              <p class="descricao-s1c1 animate-slide-up">
+                Oferecemos serviços de transporte de alta qualidade, garantindo
+                conforto, segurança e pontualidade em todas as suas viagens.
+              </p>
+            </div>
+            <div class="content-2" id="c2s1">
+              <img
+                class="img-slider"
+                src="../.resources/person.png"
+                alt="Autocarro"
+              />
+            </div>
+          </div>
+
+          <div class="slider-2">
+            <div class="content-1" id="c1s2">
+              <h2 class="title-s2c1 animate-fade-in">
+                A Sua Jornada Começa Aqui
+              </h2>
+              <p class="descricao-s2c1 animate-slide-up">
+                Planeie a sua viagem com facilidade, escolhendo entre diversas
+                opções de rotas e horários, adaptados às suas necessidades.
+              </p>
+            </div>
+            <div class="content-2" id="c2s1">
+              <img
+                class="img-slider"
+                src="../.resources/bus.png"
+                alt="Autocarro"
+              />
+            </div>
+          </div>
+
+          <div class="slider-3">
+            <div class="content-1" id="c1s3">
+              <h2 class="title-s3c1 animate-fade-in">
+                Transporte de Qualidade para Todos
+              </h2>
+              <p class="descricao-s3c1 animate-slide-up">
+                A nossa frota moderna e confiável está pronta para atender às
+                suas necessidades de transporte, seja para viagens de negócios
+                ou lazer.
+              </p>
+            </div>
+            <div class="content-2" id="c2s3">
+              <img
+                class="img-slider"
+                src="../.resources/reserveja.png"
+                alt="Reserva"
+              />
+            </div>
+          </div>
+
+          <div class="slider-4">
+            <div class="content-1" id="c1s4">
+              <h2 class="title-s4c1 animate-fade-in">
+                Reservas Simples e Eficientes
+              </h2>
+              <p class="descricao-s4c1 animate-slide-up">
+                Realize as suas reservas de forma rápida e segura, com um
+                sistema intuitivo e diversas opções de pagamento disponíveis.
+              </p>
+            </div>
+            <div class="content-2" id="c2s4">
+              <img
+                class="img-slider"
+                src="../.resources/person.png"
+                alt="Autocarro"
+              />
+            </div>
+          </div>
+        </div>
+      </container>
+
+      <container class="body-home">
+        <div class="body-content">
+          <div class="slider-btns">
+            <button class="slider-btn"></button>
+            <button class="slider-btn"></button>
+            <button class="slider-btn"></button>
+            <button class="slider-btn"></button>
+          </div>
+          <div class="body-seldestinos">
+            <!-- Origem -->
+            <div>
+              <select name="sOrigem" class="body-seldestinos-text">
+                <option value="Selecione origem">Selecione a Origem</option>
+                <option value="origem1">Origem 1</option>
+              </select>
+            </div>
+            <!-- Destino -->
+            <div>
+              <select name="sDestino" class="body-seldestinos-text">
+                <option value="Selecione destino">Selecione o Destino</option>
+                <option value="destino1">Destino 1</option>
+              </select>
+            </div>
+            <!-- Data de Ida -->
+            <div>
+              <input
+                type="text"
+                id="data"
+                class="body-seldestinos-text calendar-input"
+                placeholder="Ida"
+              />
+            </div>
+            <!-- Data de Regresso -->
+            <div>
+              <input
+                type="text"
+                id="data_regresso"
+                class="body-seldestinos-text calendar-input"
+                placeholder="Volta"
+              />
+            </div>
+            <!-- Passageiros -->
+            <div>
+              <select name="sPassageiros" class="body-seldestinos-text">
+                <option value="Passageiros">Passageiros</option>
+                <option value="1">1 Passageiro</option>
+                <option value="2">2 Passageiros</option>
+                <option value="3">3 Passageiros</option>
+              </select>
+            </div>
+            <!-- Botão Pesquisar -->
+            <div>
+              <a href="#" class="body-seldestinos-text btn-pesquisar"
+                >Pesquisar</a
+              >
+            </div>
+          </div>
+
+          <div class="body-info">
+            <div class="body-info-1">
+              <img src="../.resources/bilhete.png" alt="Bilhetes" />
+              <h3>Bilhetes</h3>
+              <p>
+                Adquira os seus bilhetes com segurança e praticidade,
+                aproveitando as nossas tarifas competitivas e múltiplas opções
+                de pagamento.
+              </p>
+            </div>
+
+            <div class="body-info-2">
+              <img src="../.resources/rota.png" alt="Rotas" />
+              <h3>Rotas</h3>
+              <p>
+                Explore a nossa extensa rede de rotas, com conexões otimizadas e
+                horários flexíveis para atender às suas necessidades de viagem.
+              </p>
+            </div>
+
+            <div class="body-info-3">
+              <img src="../.resources/horario.png" alt="Horários" />
+              <h3>Horários</h3>
+              <p>
+                Acesse informações atualizadas sobre horários de partida e
+                chegada, com monitoramento em tempo real de todas as viagens.
+              </p>
+            </div>
+
+            <div class="body-info-4">
+              <img src="../.resources/contacto.png" alt="Contactos" />
+              <h3>Contactos</h3>
+              <p>
+                A nossa equipa de atendimento está disponível para auxiliar com
+                informações, suporte e resolução de dúvidas em qualquer momento.
+              </p>
+            </div>
+          </div>
+        </div>
+      </container>
+    </container>
+  </body>
+</html>

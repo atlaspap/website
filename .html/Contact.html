@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATLAS - Contactos</title>
+    <link rel="shortcut icon" href="../.resources/logo-white-no.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../.css/Contact.css" />
+    <script src="../.js/Contact.js" type="text/javascript" defer></script>
+    <script src="../.js/animations.js" type="text/javascript" defer></script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-logo">
+        <img src="../.resources/logo-white-no.png" alt="Logo Atlas" />
+        <h1>atlas</h1>
+      </div>
+
+      <div class="nav-items">
+        <a href="Home.html">
+          <div class="nav-item">
+            <img src="../.resources/home.png" alt="Ícone Home" />
+            <h2>Home</h2>
+          </div>
+        </a>
+
+        <a href="Frotas.html">
+          <div class="nav-item">
+            <img src="../.resources/frotas.png" alt="Ícone Frotas" />
+            <h2>Frotas</h2>
+          </div>
+        </a>
+        <a href="Rotas.html">
+          <div class="nav-item">
+            <img src="../.resources/routes.png" alt="Ícone Rotas" />
+            <h2>Rotas</h2>
+          </div>
+        </a>
+        <a href="Contact.html">
+          <div class="nav-item">
+            <img src="../.resources/contacts.png" alt="Ícone Contactos" />
+            <h2>Contactos</h2>
+          </div>
+        </a>
+        <a href="AboutUs.html">
+          <div class="nav-item">
+            <img src="../.resources/about-us.png" alt="Ícone Sobre Nós" />
+            <h2>Sobre Nós</h2>
+          </div>
+        </a>
+      </div>
+
+      <div class="nav-login">
+        <p>&copy; 2025 ATLAS</p>
+      </div>
+    </nav>
+
+    <!-- Conteúdo Principal -->
+    <container class="contact">
+      <container class="header-contact">
+        <div class="content">
+          <h2 class="title animate-fade-in">Contactos</h2>
+          <p class="descricao animate-slide-up">Estamos aqui para ajudar!</p>
+        </div>
+      </container>
+
+      <container class="body-contact">
+        <div class="body-content">
+          <div class="contact-container animate-fade-in">
+            <div class="contact-info">
+              <!-- Seção de Contato Direto -->
+              <div class="contact-direct">
+                <div class="contact-section">
+                  <div class="icon-container">
+                    <img
+                      src="../.resources/phone.png"
+                      alt="Ícone telefone"
+                      class="contact-icon"
+                    />
+                  </div>
+                  <div class="contact-text">
+                    <h2>Ligue-nos diretamente:</h2>
+                    <a href="tel:+351214234576" class="phone-number"
+                      >+351 269 851 187</a
+                    >
+                    <p>
+                      Estamos disponíveis para esclarecer qualquer dúvida. Não
+                      hesite em contactar-nos!
+                    </p>
+                  </div>
+                </div>
+
+                <div class="contact-section">
+                  <div class="icon-container">
+                    <img
+                      src="../.resources/chat.png"
+                      alt="Ícone chat"
+                      class="contact-icon"
+                    />
+                  </div>
+                  <div class="contact-text">
+                    <h2>Fale com a nossa equipa:</h2>
+                    <button class="chat-button">Contacte-nos já!</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Formulário de Email -->
+              <div class="contact-form">
+                <h2>Contacte-nos por e-mail</h2>
+                <form id="emailForm">
+                  <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="motivo">Motivo do contacto:</label>
+                    <select id="motivo" name="motivo" required>
+                      <option value="">Escolha uma opção:</option>
+                      <option value="informacao">Informações gerais</option>
+                      <option value="orcamento">Pedido de orçamento</option>
+                      <option value="reclamacao">Reclamação/sugestão</option>
+                      <option value="outro">Outro</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="descricao">Descrição:</label>
+                    <textarea
+                      id="descricao"
+                      name="descricao"
+                      required
+                    ></textarea>
+                  </div>
+
+                  <div class="submit-button-container">
+                    <button type="submit" class="submit-button">Enviar</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </container>
+    </container>
+  </body>
+</html>
